@@ -6,8 +6,7 @@ Welcome to the jquery-tree-table wiki!
 
 : [[DOM markup]]
 :: [[table|<code>table</code>]]
-::: [[table|<code>thead.tr</code>]]
-:::: [[table|<code>thead.tr.td</code>]]
-::: [[table|<code>tbody.tr</code>]]
+::: [[thead.tr.th|<code>thead.tr.th</code>]]
+::: [[tbody.tr|<code>tbody.tr</code>]]
 
 :  [[JQuery API]]
