@@ -13,7 +13,7 @@ The following attributes are recognised on the <code><table></code> element.
 ; <code>data-jtt-active</code>
 : If present, indicates that the table should have a DOM observer and update the tree and sorting in response to DOM changes.
 :[[data-jtt-active|More...]]
-;<code>data-jet-insert-order</code>
+;<code>data-jtt-insert-order</code>
 : If present, indicates that any row without a specified parent is treated according to its nature  table order.
 :[[data-jtt-insert-order|More...]]
 
