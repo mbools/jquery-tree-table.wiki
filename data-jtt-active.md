@@ -1,3 +1,10 @@
+#<code>data-jtt-active</code> attribute
+
+```html
+<table data-jtt-active>
+</table>
+```
+
 If present (`true`) this associates a DOM observer with the table. Any DOM updates that violate the constraints set (see below) will result in the table being reset so that the constraints are met. The active table will also run any sort requests whenever the table changes.
 
 The observer will start when the document is ready and will always run the sort and validate operations once at this time.
