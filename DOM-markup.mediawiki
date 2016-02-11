@@ -76,4 +76,4 @@ The following attributes can be associated with <code>tr</code> elements in the 
 :[[data-jtt-fixed-parent|More...]]
 ;<code>data-jtt-limit-parent="id"</code>
 :Specifies that the identified parent must be an ancestor to this row. This row may appear as a direct child of the limit parent, or as a child to a child of the limit parent, etc.
-:[[data-jtt-fixed-parent|More...]]
+:[[data-jtt-limit-parent|More...]]
