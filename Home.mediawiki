@@ -1,5 +1,6 @@
 Welcome to the jquery-tree-table wiki!
 
+[[Motivation]]
 [[Roadmap]]
 
 : [[DOM markup]]
