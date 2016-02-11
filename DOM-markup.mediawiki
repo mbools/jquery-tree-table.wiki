@@ -18,23 +18,23 @@ The following attributes are recognised on the <code><table></code> element.
 :[[data-jtt-insert-order|More...]]
 
 
-====[[thead.tr.td|<code>thead.tr.td</code>]]====
+====[[thead.tr.th|<code>thead.tr.th</code>]]====
 
-The following attributes are recognised on the <code>td</code> element with the table's <code><thead></code>.
+The following attributes are recognised on the <code>th</code> element with the table's <code><thead></code>.
 
-If you have a more complex header, e.g. two lines with column spanning, then these attributes should be assigned to the column <code>td</code> elements that head the narrowest data columns. For example:
+If you have a more complex header, e.g. two lines with column spanning, then these attributes should be assigned to the column <code>th</code> elements that head the narrowest data columns. For example:
 
 ``` html
 <table class="jq-tree-table">
   <thead>
     <tr>
-       <td colspan="2">Group heading</td>
-       <td data-jtt-sort>Data</td>
+       <th colspan="2">Group heading</th>
+       <th data-jtt-sort>Data</th>
     </tr>
     <tr>
-       <td data-jtt-sort data-jtt-tree>Group 1 data</td>
-       <td>Group 2 data</td>
-       <td></td>
+       <th data-jtt-sort data-jtt-tree>Group 1 data</th>
+       <th>Group 2 data</th>
+       <th></th>
     </tr>
   </thead>
 </table>
