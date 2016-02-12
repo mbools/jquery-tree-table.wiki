@@ -16,7 +16,10 @@ The following attributes are recognised on the <code><table></code> element.
 ;<code>data-jtt-insert-order</code>
 : If present, indicates that any row without a specified parent is treated according to its nature  table order.
 :[[data-jtt-insert-order|More...]]
-;<code>data-jet-draw-lines</code>
+;<code>data-jtt-force-tree-constraints</code>
+: If present, indicates that any tree constraints defined on the table should be enforce regardless of a column being nominated with <code>data-jtt-tree</code>.
+:[[data-jtt-force-tree-constraints|More...]]
+;<code>data-jtt-draw-lines</code>
 : If present, indicates that lines connecting children to parents should be drawn in the tree.
 :[[data-jtt-draw-lines|More...]]
 ;<code>data-jtt-open-glyph="class list"</code>
