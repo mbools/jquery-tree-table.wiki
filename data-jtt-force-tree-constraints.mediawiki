@@ -1,0 +1,5 @@
+=<code>data-jtt-force-tree-constraints</code>=
+
+For performance reasons, Table Tree will ignore any [[Tree Constraints|tree constraints]] applied to the table rows if there is not a table column marked with [[data-jtt-tree|<code>data-jtt-tree</code>]]. If <code>data-jtt-force-tree-constraints</code> is present on the <code><tree></code> element then the constraints are applied regardless.
+
+This may be confusing to user as it will prevent, for example, drag and drop changes if <code>data-jet-active</code> is also applied, and will also effect sorting outcomes (the tree constraints are always considered the first sort grouping and priority) so use with care.
