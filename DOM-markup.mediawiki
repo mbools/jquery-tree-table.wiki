@@ -42,6 +42,35 @@ If you have a more complex header, e.g. two lines with column spanning, then the
 
 Here, the first header row identifies the third column as sorted, while the second row identifies the first column (more specific than the 'Group heading' cell above it) as both sorted and to be displayed as a tree.
 
+If column specifications overlap then those in earlier rows are treated as defaults to those in later rows.
+
+``` html
+<table class="jq-tree-table">
+  <thead>
+    <tr>
+       <th colspan="2" data-jtt-sort-order="desc">Group heading</th>
+       <th data-jtt-sort>Data</th>
+    </tr>
+    <tr>
+       <th data-jtt-sort-order="asc" data-jtt-tree>Group 1 data</th>
+       <th>Group 2 data</th>
+       <th></th>
+    </tr>
+  </thead>
+</table>
+```
+
+In the example above the following holds:
+
+{|
+! attribute !! col 1 !! col 2 !! col 3
+|-
+! <code>data-jtt-sort-order</code> || asc || desc || undefined |
+|-
+! <code>data-jtt-sort</code> || undefined || undefined || true |
+|-
+! <code>data-jtt-tree</code> || true || undefined || undefined |
+|}
 ;<code>data-jtt-tree</code>
 :If present, indicates that the associated <code>td</code> element is the column to be treated as a tree.
 :If more than one <code>td</code> element carries this attribute then the first (left to right) will be taken and the others ignored.
